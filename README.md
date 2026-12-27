@@ -1,5 +1,10 @@
 # django-delete-preview
 
+[![PyPI](https://img.shields.io/pypi/v/django-delete-preview)](https://pypi.org/project/django-delete-preview/)
+[![Python](https://img.shields.io/pypi/pyversions/django-delete-preview)](https://pypi.org/project/django-delete-preview/)
+[![CI](https://github.com/adrianomargarin/django-delete-preview/actions/workflows/ci.yml/badge.svg)](https://github.com/adrianomargarin/django-delete-preview/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Preview cascade deletes before execution and enforce safe deletion with explicit confirmation.
 
 ## Features
@@ -270,3 +275,7 @@ ruff check src tests
 # Type check
 mypy src/django_delete_preview
 ```
+
+## License
+
+[MIT](LICENSE)

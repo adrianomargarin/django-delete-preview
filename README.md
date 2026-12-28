@@ -15,7 +15,7 @@ Preview cascade deletes before execution and enforce safe deletion with explicit
 - For QuerySets, use `delete_with_preview(confirm=True)` — the standard `.delete()` on QuerySets is **not overridden**
 - Django management command for inspecting from the command line
 - Works with any Django model — no schema changes required
-- Python 3.10+, Django 4.2+, fully typed
+- Python 3.10+ and Django 4.2+, fully typed (tested on Python 3.10–3.14 with Django 4.2, 5.2 and 6.0)
 
 ## Installation
 
